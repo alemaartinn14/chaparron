@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Chaparrón</title>
+  <meta name="description" content="Pide información o solicita una demostración.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="blockchain.html">Blockchain</a></li>
+        <li><a href="startup.html">Empresa</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="legal.html">FAQ y legal</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="bloque titulo-pagina"><h1>Cuéntanos qué organizas</h1><p class="entrada">Pide información, haz una consulta o solicita una demostración del producto.</p></section>
+    <section class="bloque">
+      <!-- novalidate: los errores los muestra js/contacto.js -->
+      <form id="form-contacto" class="formulario" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" autocomplete="name" aria-describedby="error-nombre"><p class="error" id="error-nombre"></p>
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" autocomplete="email" aria-describedby="error-correo"><p class="error" id="error-correo"></p>
+        <label for="motivo">Motivo</label>
+        <select id="motivo" aria-describedby="error-motivo"><option value="">Elige una opción</option><option>Solicitar una demostración</option><option>Pedir información</option><option>Proponer una colaboración</option></select><p class="error" id="error-motivo"></p>
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="6" aria-describedby="error-mensaje"></textarea><p class="error" id="error-mensaje"></p>
+        <div class="casilla"><input type="checkbox" id="privacidad" aria-describedby="error-privacidad"><label for="privacidad">He leído la <a href="legal.html#privacidad">política de privacidad</a></label></div><p class="error" id="error-privacidad"></p>
+        <button class="boton" type="submit">Enviar mensaje</button>
+        <p id="confirmacion" class="confirmacion" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+  <script src="../js/contacto.js"></script>
+</body>
+</html>

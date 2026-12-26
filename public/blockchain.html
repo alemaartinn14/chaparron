@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockchain | Chaparrón</title>
+  <meta name="description" content="Cómo usa Chaparrón la blockchain, los contratos inteligentes y los oráculos.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="blockchain.html" aria-current="page">Blockchain</a></li>
+        <li><a href="startup.html">Empresa</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="legal.html">FAQ y legal</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="bloque titulo-pagina">
+      <h1>Un acuerdo que nadie puede cambiar a escondidas</h1>
+      <p class="entrada">Chaparrón guarda cada seguro en una blockchain: un registro compartido en el que cada bloque está enlazado con el anterior.</p>
+    </section>
+
+    <section class="bloque">
+      <h2>Intenta hacer trampas</h2>
+      <p>Esta es la historia de un seguro en tres bloques. Cambia cualquier texto, por ejemplo la lluvia o el dinero, y mira qué le pasa a la cadena.</p>
+      <p id="estado" class="estado" role="status"></p>
+      <!-- Los bloques los crea js/cadena.js -->
+      <div id="cadena" class="cadena"></div>
+      <button class="boton" type="button" id="restaurar">Restaurar la cadena</button>
+      <p class="nota">Los hashes son SHA-256 de verdad, calculados en tu navegador. La cadena es una simulación: no está conectada a ninguna red.</p>
+    </section>
+
+    <section class="bloque bloque-azul">
+      <h2>Qué acabas de ver</h2>
+      <dl class="casos">
+        <div><dt>Hash</dt><dd>Es la huella digital de un bloque. Si cambia una sola letra, la huella sale completamente distinta.</dd></div>
+        <div><dt>Enlace entre bloques</dt><dd>Cada bloque incluye el hash del anterior. Por eso, si tocas uno, también dejan de valer los que vienen después.</dd></div>
+        <div><dt>Copias repartidas</dt><dd>En una red real, muchos ordenadores guardan la misma cadena. Aunque alguien recalculara todos los hashes de su copia, no coincidiría con las demás.</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloque">
+      <h2>El contrato inteligente</h2>
+      <p>Es un programa guardado en la blockchain. El nuestro solo tiene una regla:</p>
+      <pre class="contrato"><code>si lluvia &gt; límite:
+    pagar al cliente
+si no:
+    terminar sin pago</code></pre>
+      <h2>El oráculo</h2>
+      <p>Un contrato no puede consultar el tiempo por su cuenta. El oráculo recoge la lluvia de la estación meteorológica y la escribe en la blockchain. Es la pieza más delicada: la cadena impide cambiar el dato después, pero no asegura que fuera correcto al escribirlo.</p>
+      <p><a class="enlace" href="blog.html#oraculos">Leer más sobre los oráculos</a></p>
+    </section>
+
+    <section class="bloque">
+      <h2>¿No valdría una base de datos normal?</h2>
+      <p>Valdría si todos confiaran en quien la controla. Aquí la controlaría la aseguradora, que es justo quien tiene que pagar. La blockchain merece la pena porque las dos partes tienen intereses opuestos y ambas pueden comprobar el registro.</p>
+      <p><a class="boton" href="producto.html#calculadora">Calcular mi precio</a></p>
+    </section>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+  <script src="../js/cadena.js"></script>
+</body>
+</html>

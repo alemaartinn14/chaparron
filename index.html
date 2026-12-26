@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaparrón, el seguro de lluvia que paga solo</title>
+  <meta name="description" content="Seguro de lluvia con contratos inteligentes en blockchain. Si llueve más de lo acordado, cobras sin papeleo.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="public/producto.html">Producto</a></li>
+        <li><a href="public/blockchain.html">Blockchain</a></li>
+        <li><a href="public/startup.html">Empresa</a></li>
+        <li><a href="public/equipo.html">Equipo</a></li>
+        <li><a href="public/blog.html">Blog</a></li>
+        <li><a href="public/socios.html">Socios</a></li>
+        <li><a href="public/legal.html">FAQ y legal</a></li>
+        <li><a href="public/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="portada">
+      <div class="portada-texto">
+        <h1>Si llueve en tu fiesta, cobras</h1>
+        <p class="entrada">Chaparrón es un seguro de lluvia que funciona con blockchain. Acordamos cuántos litros son demasiados y, si se superan, un contrato inteligente ordena el pago: sin peritos y sin papeleo.</p>
+        <a class="boton" href="public/producto.html#calculadora">Calcular mi precio</a>
+        <a class="enlace" href="public/contacto.html">Solicitar una demostración</a>
+      </div>
+
+      <!-- Pluviómetro: lo mueve js/pluviometro.js -->
+      <div class="demo">
+        <div class="pluviometro" aria-hidden="true">
+          <div class="agua" id="agua"></div>
+          <div class="limite"><span>Límite: 5 mm</span></div>
+        </div>
+        <div class="demo-control">
+          <label for="lluvia">Haz que llueva</label>
+          <input type="range" id="lluvia" min="0" max="20" value="2">
+          <p class="lectura"><span id="mm">2</span> mm</p>
+          <p id="resultado" class="resultado" aria-live="polite">No hay pago: sigue la fiesta.</p>
+          <p class="nota">Ejemplo con 2.000 € asegurados. Un milímetro equivale a un litro por metro cuadrado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <h2>Así funciona</h2>
+      <ol class="pasos">
+        <li><h3>Eliges el límite</h3><p>Nos dices dónde y cuándo es tu evento, cuánto quieres asegurar y a partir de cuántos milímetros te lo arruina.</p></li>
+        <li><h3>Medimos la lluvia</h3><p>El día del evento, un oráculo lleva el dato de la estación meteorológica al contrato inteligente.</p></li>
+        <li><h3>Se paga solo</h3><p>Si el dato supera tu límite, el contrato ordena el pago. Nadie tiene que valorar los daños.</p></li>
+      </ol>
+    </section>
+
+    <section class="bloque bloque-oscuro">
+      <h2>La blockchain que hay detrás</h2>
+      <p>El cliente quiere cobrar y la aseguradora prefiere no pagar. Con blockchain, ninguno tiene que fiarse del otro: el acuerdo, el dato de lluvia y el pago quedan en bloques enlazados que nadie puede cambiar sin que se note.</p>
+      <ol class="cadena-simple">
+        <li><strong>Bloque 1</strong>Se firma la póliza</li>
+        <li><strong>Bloque 2</strong>El oráculo anota la lluvia</li>
+        <li><strong>Bloque 3</strong>El contrato ordena el pago</li>
+      </ol>
+      <p><a class="boton boton-claro" href="public/blockchain.html">Intentar manipular la cadena</a></p>
+    </section>
+
+    <section class="bloque bloque-azul">
+      <h2>Qué ganas frente a un seguro de siempre</h2>
+      <dl class="ventajas">
+        <div><dt>Sabes cuándo cobras</dt><dd>La única condición es un número que conoces antes de contratar.</dd></div>
+        <div><dt>No tienes que demostrar nada</dt><dd>El dato de lluvia es público. No hacen falta fotos, facturas ni visitas.</dd></div>
+        <div><dt>Las reglas no cambian</dt><dd>Quedan escritas en un contrato inteligente que ninguna de las partes puede modificar por su cuenta.</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloque">
+      <h2>Para quien organiza al aire libre</h2>
+      <ul class="publico">
+        <li><strong>Parejas</strong> que celebran su boda en una finca.</li>
+        <li><strong>Ayuntamientos y peñas</strong> con las fiestas del pueblo.</li>
+        <li><strong>Promotores</strong> de conciertos y festivales.</li>
+        <li><strong>Hosteleros</strong> que viven de la terraza.</li>
+      </ul>
+      <p><a class="enlace" href="public/producto.html">Ver el producto y los planes</a></p>
+    </section>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="public/legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="public/legal.html#privacidad">Privacidad</a></li>
+      <li><a href="public/contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/pluviometro.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+/* Hoja de estilos global: la usan todas las páginas */
+
+/* 1. Fuentes, guardadas en css/fonts */
+@font-face { font-family: "Gabarito"; src: url("fonts/gabarito-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url("fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url("fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* 2. Colores: si se cambia uno aquí, cambia en toda la web */
+:root {
+  --amarillo: #ffcb1f;   /* chubasquero */
+  --azul: #14305c;       /* cielo de tormenta: textos y botones */
+  --agua: #2f7fc1;
+  --cielo: #e3eef6;
+  --rojo: #b92f20;       /* límite del contrato y errores */
+  --blanco: #ffffff;
+}
+
+/* 3. Base */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Atkinson", Arial, sans-serif; font-size: 1.125rem; line-height: 1.55; color: var(--azul); background: var(--blanco); }
+h1, h2, h3, dt, summary, .logo { font-family: "Gabarito", Arial, sans-serif; font-weight: 700; line-height: 1.12; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.25rem); margin: 0 0 1.25rem; max-width: 16ch; text-wrap: balance; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.25rem); margin: 0 0 1rem; }
+h3 { font-size: 1.3rem; margin: 0 0 .4rem; }
+p { max-width: 65ch; margin: 0 0 1rem; }
+a { color: inherit; text-underline-offset: .2em; }
+img { max-width: 100%; height: auto; }
+:focus-visible { outline: 3px solid var(--agua); outline-offset: 3px; }
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 1rem; top: 1rem; background: var(--blanco); padding: .5rem 1rem; z-index: 2; }
+
+/* 4. Cabecera y menú */
+.cabecera { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding: 1rem 6vw; }
+.logo { display: flex; align-items: center; gap: .6rem; font-size: 1.5rem; text-decoration: none; }
+.menu ul { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; list-style: none; margin: 0; padding: 0; }
+.menu a { display: block; padding: .4rem 0; text-decoration: none; border-bottom: 3px solid transparent; }
+.menu a:hover, .menu a[aria-current] { border-color: var(--amarillo); }
+.boton-menu { display: none; font: inherit; color: inherit; background: none; border: 2px solid var(--azul); padding: .35rem .9rem; cursor: pointer; }
+
+/* 5. Piezas comunes */
+.bloque { padding: 2.75rem 6vw; }
+.titulo-pagina { background: var(--amarillo); padding-block: 4rem 3rem; }
+.titulo-pagina h1 { max-width: 20ch; }
+.bloque-azul { background: var(--cielo); }
+.entrada { font-size: 1.3rem; line-height: 1.45; max-width: 52ch; }
+.nota { font-size: 1rem; }
+.boton { display: inline-block; font: inherit; font-weight: 700; color: var(--blanco); background: var(--azul); border: 0; padding: .8rem 1.4rem; text-decoration: none; cursor: pointer; margin: .5rem 1.25rem .5rem 0; }
+.boton:hover { background: #0c2042; }
+.enlace { font-weight: 700; }
+.lista { max-width: 68ch; padding-left: 1.2rem; }
+.lista li { margin-bottom: .5rem; }
+
+/* 6. Portada y pluviómetro */
+.portada { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; background: var(--amarillo); padding: 4rem 6vw; }
+.demo { display: flex; gap: 2.5rem; align-items: flex-end; }
+.pluviometro { position: relative; flex: 0 0 130px; height: 380px; background: rgba(255,255,255,.65); border: 4px solid var(--azul); border-top: 0; border-radius: 0 0 26px 26px; }
+.agua { position: absolute; inset: auto 0 0; height: 10%; background: var(--agua); border-radius: 0 0 21px 21px; transition: height .25s; }
+.limite { position: absolute; left: -14px; right: -14px; bottom: 25%; border-top: 4px dashed var(--rojo); }
+.limite span { position: absolute; left: 14px; right: 14px; bottom: 6px; text-align: center; font-size: 1rem; font-weight: 700; background: var(--blanco); }
+.demo-control label { font-weight: 700; }
+.demo-control input { width: 100%; accent-color: var(--azul); height: 2rem; }
+.lectura { font-family: "Gabarito", Arial, sans-serif; font-size: 3.5rem; line-height: 1; margin: .5rem 0; }
+.resultado { font-weight: 700; min-height: 3.2em; }
+
+/* 7. Listas de contenido */
+.pasos { padding: 0; margin: 2rem 0 0; list-style: none; counter-reset: paso; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2.5rem; }
+.pasos li { counter-increment: paso; border-top: 4px solid var(--azul); padding-top: 1rem; }
+.pasos h3::before { content: counter(paso) ". "; }
+.ventajas, .casos { margin: 0; }
+.ventajas div, .casos div { display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 2rem; padding: 1.25rem 0; border-top: 1px solid var(--azul); }
+dt { font-size: 1.3rem; }
+dd { margin: 0; max-width: 60ch; }
+.publico { list-style: none; padding: 0; font-size: 1.3rem; }
+.publico li { margin-bottom: .6rem; }
+.tabla { overflow-x: auto; margin-bottom: 1.5rem; }
+table { border-collapse: collapse; min-width: 620px; width: 100%; max-width: 1000px; }
+th, td { text-align: left; vertical-align: top; padding: .9rem 1rem .9rem 0; border-bottom: 1px solid var(--azul); }
+
+/* 8. Formularios y calculadora */
+form label { display: block; font-weight: 700; margin: 1rem 0 .3rem; }
+input[type="text"], input[type="email"], input[type="number"], select, textarea { width: 100%; font: inherit; color: inherit; background: var(--blanco); border: 2px solid var(--azul); padding: .6rem .7rem; }
+[aria-invalid="true"] { border-color: var(--rojo) !important; }
+.error { color: var(--rojo); font-weight: 700; margin: .3rem 0 0; }
+.formulario { max-width: 600px; }
+.formulario .casilla { display: flex; gap: .7rem; align-items: center; margin-top: 1.25rem; }
+.casilla input { width: 1.3rem; height: 1.3rem; }
+.casilla label { margin: 0; font-weight: 400; }
+.formulario .boton { margin-top: 1.5rem; }
+.confirmacion:not(:empty) { background: var(--cielo); padding: 1rem; margin-top: 1rem; }
+.calculadora { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1000px; margin-bottom: 1.5rem; }
+.precio { font-family: "Gabarito", Arial, sans-serif; font-size: 4rem; line-height: 1; }
+.registro { padding-left: 1.3rem; min-height: 9rem; }
+
+/* 9. Equipo */
+.organigrama, .organigrama ul { list-style: none; padding: 0; margin: 0; }
+.organigrama > li > .nodo { max-width: 300px; margin: 0 auto; background: var(--amarillo); }
+.nodo { display: block; padding: .9rem 1rem; border: 2px solid var(--azul); text-decoration: none; text-align: center; background: var(--blanco); }
+.nodo:hover { background: var(--cielo); }
+.nodo span { display: block; font-size: 1rem; }
+.areas { display: grid; grid-template-columns: repeat(5, 1fr); position: relative; padding-top: 2rem !important; }
+.areas::before { content: ""; position: absolute; top: 0; left: 50%; height: 2rem; border-left: 2px solid var(--azul); }
+.areas > li { position: relative; padding: 2rem .5rem 0; }
+.areas > li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2px solid var(--azul); }
+.areas > li:first-child::before { left: 50%; }
+.areas > li:last-child::before { right: 50%; }
+.areas > li::after { content: ""; position: absolute; top: 0; left: 50%; height: 2rem; border-left: 2px solid var(--azul); }
+.areas ul { padding-top: 2rem; position: relative; }
+.areas ul::before { content: ""; position: absolute; top: 0; left: 50%; height: 2rem; border-left: 2px solid var(--azul); }
+.perfil { display: grid; grid-template-columns: minmax(200px, 320px) 1fr; gap: 3.5rem; align-items: start; }
+.perfil img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.perfil h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.perfil h2 { font-size: 1.6rem; margin-top: 2rem; }
+.rellenar { background: #ffe58a; }  /* marca lo que falta por completar */
+
+/* 10. Blog, socios y preguntas */
+.socios { list-style: none; padding: 0; margin: 0; }
+.articulo h2 { max-width: 28ch; }
+.socios li { display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 2rem; padding: 2rem 0; border-bottom: 1px solid var(--azul); }
+.socios h2 { margin: 0; }
+.preguntas details { border-bottom: 1px solid var(--azul); max-width: 800px; }
+.preguntas summary { font-size: 1.3rem; padding: 1.1rem 0; cursor: pointer; }
+.preguntas > p { margin-top: 2rem; }
+.indice { padding-left: 1.2rem; }
+.articulo + .articulo { border-top: 1px solid var(--azul); }
+.articulo h3 { font-size: 1.4rem; margin-top: 1.75rem; }
+
+/* 11. Blockchain */
+.bloque-oscuro { background: var(--azul); color: var(--blanco); }
+.boton-claro { background: var(--amarillo); color: var(--azul); }
+.boton-claro:hover { background: var(--blanco); }
+.cadena-simple { list-style: none; padding: 0; margin: 2rem 0; display: flex; gap: 2.5rem; }
+.cadena-simple li { position: relative; flex: 1; border: 2px solid var(--amarillo); padding: 1rem 1.2rem; }
+.cadena-simple strong { display: block; color: var(--amarillo); }
+.cadena-simple li + li::before { content: ""; position: absolute; right: 100%; top: 50%; width: 2.6rem; border-top: 4px dotted var(--amarillo); }
+.estado { font-size: 1.3rem; font-weight: 700; min-height: 1.5em; }
+.cadena { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 1.5rem; }
+.eslabon { border: 3px solid var(--azul); padding: 1.25rem; min-width: 0; }
+.eslabon.roto { border: 3px dashed var(--rojo); }
+.eslabon label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.eslabon dl { margin: 1rem 0 0; }
+.eslabon dt { font-family: inherit; font-size: 1rem; }
+.eslabon dd { font-family: monospace; font-size: 1rem; overflow-wrap: anywhere; margin-bottom: .6rem; }
+.veredicto { font-weight: 700; margin: 0; }
+.roto .veredicto { color: var(--rojo); }
+.contrato { background: var(--cielo); padding: 1.25rem; font-size: 1.1rem; max-width: 65ch; overflow-x: auto; margin: 0 0 2.5rem; }
+
+/* 12. Pie */
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; background: var(--azul); color: var(--blanco); padding: 2.5rem 6vw; }
+.pie p { max-width: 48ch; margin: 0; }
+.pie ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; margin: 0; padding: 0; }
+
+/* 13. Pantallas pequeñas */
+@media (max-width: 1000px) {
+  .cadena { grid-template-columns: 1fr; }
+  .cadena-simple { flex-direction: column; }
+  .cadena-simple li + li::before { right: auto; left: 50%; top: auto; bottom: 100%; width: 0; height: 2.6rem; border-top: 0; border-left: 4px dotted var(--amarillo); }
+  .boton-menu { display: block; }
+  .menu { display: none; width: 100%; }
+  .menu.abierto { display: block; }
+  .menu ul { flex-direction: column; }
+  .portada, .calculadora, .perfil { grid-template-columns: 1fr; }
+  .portada { padding-block: 2.5rem; }
+  .demo { gap: 2rem; }
+  .pluviometro { flex-basis: 100px; height: 300px; margin-left: 14px; }
+  .perfil img { max-width: 260px; }
+  .areas { grid-template-columns: 1fr; gap: 1rem; padding-top: 1rem !important; }
+  .areas > li { padding: 0; }
+  .areas::before, .areas > li::before, .areas > li::after { display: none; }
+  .areas ul { padding: 1rem 0 0 2rem; }
+  .areas ul::before { display: none; }
+  .ventajas div, .casos div, .socios li { grid-template-columns: 1fr; gap: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

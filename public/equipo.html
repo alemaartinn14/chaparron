@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipo | Chaparrón</title>
+  <meta name="description" content="Organigrama y equipo de Chaparrón.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="blockchain.html">Blockchain</a></li>
+        <li><a href="startup.html">Empresa</a></li>
+        <li><a href="equipo.html" aria-current="page">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="legal.html">FAQ y legal</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="bloque titulo-pagina">
+      <h1>El equipo</h1>
+      <p class="entrada">Somos estudiantes de primero de Ingeniería Informática en la Universidad Francisco de Vitoria. Somos cuatro personas y nos repartimos siete puestos. Pulsa en cada uno para ver su perfil.</p>
+    </section>
+    <section class="bloque">
+      <h2>Organigrama</h2>
+      <!-- Quien tiene dos puestos aparece en los dos, y ambos enlaces llevan a su página -->
+      <ul class="organigrama">
+        <li><a class="nodo" href="perfil1.html"><strong class="rellenar">[Nombre de CEO]</strong><span>CEO, dirección ejecutiva</span></a>
+          <ul class="areas">
+            <li><a class="nodo" href="perfil2.html"><strong class="rellenar">[Nombre de CTO]</strong><span>CTO, tecnología</span></a></li>
+            <li><a class="nodo" href="perfil3.html"><strong class="rellenar">[Nombre de CPO]</strong><span>CPO, producto</span></a>
+              <ul><li><a class="nodo" href="perfil4.html"><strong class="rellenar">[Nombre de CMO]</strong><span>UX/UI Lead, diseño</span></a></li></ul>
+            </li>
+            <li><a class="nodo" href="perfil4.html"><strong class="rellenar">[Nombre de CMO]</strong><span>CMO, marketing</span></a></li>
+            <li><a class="nodo" href="perfil1.html"><strong class="rellenar">[Nombre de CEO]</strong><span>COO, operaciones</span></a></li>
+            <li><a class="nodo" href="perfil3.html"><strong class="rellenar">[Nombre de CPO]</strong><span>CFO, finanzas</span></a></li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Chaparrón</title>
+  <meta name="description" content="Artículos sobre seguros paramétricos, oráculos y blockchain.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="blockchain.html">Blockchain</a></li>
+        <li><a href="startup.html">Empresa</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="legal.html">FAQ y legal</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="bloque titulo-pagina"><h1>Blog</h1><p class="entrada">Explicamos sin rodeos la blockchain y los seguros que hay detrás de Chaparrón.</p>
+      <ul class="indice">
+        <li><a href="#oraculos">Qué es un oráculo y por qué un seguro lo necesita</a></li>
+        <li><a href="#parametrico">Seguro tradicional y seguro paramétrico: en qué se diferencian</a></li>
+        <li><a href="#verbena">Caso de uso: la verbena que se quedó sin orquesta</a></li>
+      </ul>
+    </section>
+    <article class="bloque articulo" id="oraculos">
+      <p class="nota">Análisis, diciembre de 2026</p>
+      <h2>Qué es un oráculo y por qué un seguro lo necesita</h2>
+      <p class="entrada">Un contrato inteligente no puede mirar por la ventana. Alguien tiene que contarle si llueve.</p>
+      <p>Un contrato inteligente es un programa que vive en una blockchain. Cumple sus reglas al pie de la letra, pero solo conoce lo que hay dentro de la cadena. No puede abrir una web ni consultar una estación meteorológica.</p>
+      <h3>El mensajero</h3>
+      <p>Un oráculo es el servicio que recoge un dato de fuera y lo escribe en la blockchain. En nuestro caso, el dato son los milímetros de lluvia. Con él, el contrato puede comparar y decidir.</p>
+      <h3>¿Y si el mensajero miente?</h3>
+      <p>Es la pregunta importante. Si todo depende de una sola fuente, un error o una trampa provocaría un pago injusto. Por eso las redes de oráculos consultan varias fuentes y combinan las respuestas.</p>
+      <p>La blockchain garantiza que el dato no cambia una vez escrito. No garantiza que fuera cierto al escribirlo.</p>
+    </article>
+    <article class="bloque articulo" id="parametrico">
+      <p class="nota">Conceptos, diciembre de 2026</p>
+      <h2>Seguro tradicional y seguro paramétrico: en qué se diferencian</h2>
+      <p class="entrada">Uno paga por lo que has perdido. El otro, por lo que ha pasado.</p>
+      <p>Con un seguro tradicional, primero ocurre el daño, después alguien lo valora y al final se paga según esa valoración. Con uno paramétrico se acuerda antes un dato y un límite: si se supera, se paga la cantidad pactada.</p>
+      <div class="tabla"><table><thead><tr><th scope="col">Aspecto</th><th scope="col">Tradicional</th><th scope="col">Paramétrico</th></tr></thead><tbody>
+      <tr><th scope="row">Qué activa el pago</th><td>Un daño demostrado</td><td>Un dato medido</td></tr>
+      <tr><th scope="row">Cuánto se paga</th><td>Según la valoración</td><td>Una cantidad fijada antes</td></tr>
+      <tr><th scope="row">Punto débil</th><td>El tiempo y los trámites</td><td>El dato puede no coincidir con tu pérdida</td></tr></tbody></table></div>
+      <h3>Ninguno es mejor siempre</h3>
+      <p>El paramétrico es más rápido y claro, pero puede pagarte poco si pierdes mucho, o no pagarte si la tormenta cae lejos de la estación. Funciona bien cuando el dato y la pérdida van muy unidos, como la lluvia y una verbena.</p>
+    </article>
+    <article class="bloque articulo" id="verbena">
+      <p class="nota">Caso de uso, diciembre de 2026</p>
+      <h2>Caso de uso: la verbena que se quedó sin orquesta</h2>
+      <p class="entrada">Un ejemplo inventado, con números, para ver el seguro de principio a fin.</p>
+      <p>Imaginemos un pueblo que contrata una orquesta por 4.000 € para la noche grande de sus fiestas. Si llueve, la orquesta cobra igual y la plaza se queda vacía.</p>
+      <h3>Antes de la fiesta</h3>
+      <p>El ayuntamiento asegura 4.000 € con un límite de 5 mm. El acuerdo queda guardado en un contrato inteligente que ambas partes pueden consultar.</p>
+      <h3>Esa noche</h3>
+      <p>Cae una tormenta y la estación más cercana registra 12 mm. El oráculo envía el dato, el contrato comprueba que 12 es mayor que 5 y ordena el pago de 4.000 €.</p>
+      <h3>¿Y si hubieran caído 4 mm?</h3>
+      <p>No habría pago, aunque la fiesta se hubiera suspendido. Por eso elegir bien el límite es la decisión más importante al contratar.</p>
+      <p><a class="boton" href="producto.html#calculadora">Probar la calculadora</a></p>
+    </article>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+</body>
+</html>

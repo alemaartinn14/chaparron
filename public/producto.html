@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | Chaparrón</title>
+  <meta name="description" content="Cómo funciona el seguro de lluvia de Chaparrón, casos de uso, calculadora y planes.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y menú: iguales en todas las páginas -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="36" height="36">Chaparrón</a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="producto.html" aria-current="page">Producto</a></li>
+        <li><a href="blockchain.html">Blockchain</a></li>
+        <li><a href="startup.html">Empresa</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="socios.html">Socios</a></li>
+        <li><a href="legal.html">FAQ y legal</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+<section class="bloque titulo-pagina">
+      <h1>Un seguro que solo mira el pluviómetro</h1>
+      <p class="entrada">Chaparrón es un seguro paramétrico: no paga por los daños, sino cuando un dato medible supera un límite acordado.</p>
+    </section>
+
+    <section class="bloque">
+      <h2>El problema</h2>
+      <p>Quien organiza algo al aire libre paga por adelantado la carpa, la música y la comida. Si llueve, ese dinero se pierde. Un seguro tradicional puede cubrirlo, pero hay que demostrar los daños, esperar una valoración y aceptar la decisión de la aseguradora.</p>
+    </section>
+
+    <section class="bloque">
+      <h2>Qué hace Chaparrón</h2>
+      <ul class="lista">
+        <li><strong>Calcula el precio al momento</strong> según el lugar, la época, el límite de lluvia y el dinero asegurado.</li>
+        <li><strong>Guarda el acuerdo en un contrato inteligente</strong>, un programa que se ejecuta en una blockchain.</li>
+        <li><strong>Consulta la lluvia con un oráculo</strong>, el servicio que lleva datos del mundo real a la blockchain.</li>
+        <li><strong>Ordena el pago automáticamente</strong> si se supera el límite.</li>
+      </ul>
+    </section>
+
+    <section class="bloque bloque-azul" id="calculadora">
+      <h2>Calcula tu precio y prueba qué pasaría</h2>
+      <div class="calculadora">
+        <form id="form-calculadora">
+          <label for="ciudad">Lugar del evento</label>
+          <select id="ciudad"><option value="badajoz">Badajoz</option><option value="bilbao">Bilbao</option><option value="madrid" selected>Madrid</option><option value="sevilla">Sevilla</option></select>
+          <label for="epoca">Época del año</label>
+          <select id="epoca"><option value="primavera">Primavera</option><option value="verano">Verano</option><option value="otono">Otoño</option><option value="invierno">Invierno</option></select>
+          <label for="limite">Pagar si llueve más de</label>
+          <select id="limite"><option value="2">2 mm (lluvia débil)</option><option value="5" selected>5 mm (lluvia moderada)</option><option value="10">10 mm (lluvia fuerte)</option></select>
+          <label for="cobertura">Dinero asegurado, en euros</label>
+          <input type="number" id="cobertura" min="500" max="20000" step="100" value="2000" required aria-describedby="error-cobertura">
+          <p id="error-cobertura" class="error" role="alert"></p>
+        </form>
+        <div class="resultado-calculadora">
+          <p>Precio del seguro</p>
+          <p class="precio" id="precio" aria-live="polite">–</p>
+          <button class="boton" type="button" id="simular">Simular el día del evento</button>
+          <ol id="registro" class="registro" aria-live="polite"></ol>
+        </div>
+      </div>
+      <p class="nota">Demostración: las probabilidades y la lluvia son inventadas y todo ocurre en tu navegador. No hay ninguna blockchain conectada.</p>
+    </section>
+
+    <section class="bloque">
+      <h2>Casos de uso</h2>
+      <dl class="casos">
+        <div><dt>Una boda en una finca</dt><dd>La pareja asegura 3.000 € con un límite de 2 mm. Si llueve, ese dinero ayuda a pagar una carpa de última hora.</dd></div>
+        <div><dt>La verbena del pueblo</dt><dd>El ayuntamiento asegura el caché de la orquesta. Si hay que suspender por una tormenta que supera el límite, recupera lo asegurado.</dd></div>
+        <div><dt>Una terraza en primavera</dt><dd>El bar asegura todos los fines de semana de la temporada y compensa parte de los días sin clientes.</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloque" id="planes">
+      <h2>Planes</h2>
+      <div class="tabla"><table>
+        <thead><tr><th scope="col">Plan</th><th scope="col">Para</th><th scope="col">Cobertura máxima</th><th scope="col">Cómo se paga</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Un día</th><td>Bodas, comuniones y cumpleaños</td><td>5.000 €</td><td>Un pago por evento</td></tr>
+          <tr><th scope="row">Cartel</th><td>Conciertos, ferias y fiestas de varios días</td><td>20.000 €</td><td>Un pago por evento, con un límite para cada día</td></tr>
+          <tr><th scope="row">Temporada</th><td>Terrazas y empresas de eventos</td><td>A medida</td><td>Cuota mensual</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="bloque bloque-azul">
+      <h2>Modelo de negocio</h2>
+      <p>El cliente paga un precio por adelantado. Una parte se reserva para los pagos por lluvia y otra, el margen, cubre los gastos y el beneficio de la empresa. En la calculadora ese margen es del 25 % sobre el riesgo estimado.</p>
+      <p>Para operar de verdad harían falta una aseguradora autorizada que respaldara las pólizas y un reaseguro para los días en que llueve en muchos eventos a la vez.</p>
+    </section>
+
+    <section class="bloque">
+      <h2>Lo que no cubre</h2>
+      <p>Solo cuenta la lluvia medida en la estación más cercana. Puede llover en tu finca y no en la estación, o al revés. A esa diferencia se le llama riesgo de base y es la principal limitación de este tipo de seguros. Tampoco se cubren el viento, el granizo ni las cancelaciones por otros motivos.</p>
+      <p><a class="boton" href="contacto.html">Solicitar una demostración</a></p>
+    </section>
+  </main>
+
+  <!-- Pie: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Chaparrón es una startup ficticia creada para la asignatura Fundamentos (UFV). No vende seguros.</p>
+    <ul>
+      <li><a href="legal.html#preguntas">Preguntas frecuentes</a></li>
+      <li><a href="legal.html#privacidad">Privacidad</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="../js/menu.js"></script>
+  <script src="../js/calculadora.js"></script>
+</body>
+</html>
