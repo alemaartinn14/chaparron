@@ -17,12 +17,14 @@ function comprobar(id) {
   // algo + @ + algo + punto + algo, sin espacios
   if (id === "correo" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor)) return "Escribe un correo válido, como ana@ejemplo.com.";
   if (id === "motivo" && valor === "") return "Elige un motivo.";
+  // Opcional: si se escribe, 9 cifras que empiecen por 6, 7, 8 o 9
+  if (id === "telefono" && valor !== "" && !/^[6-9][0-9]{8}$/.test(valor.replaceAll(" ", ""))) return "Escribe un teléfono de 9 cifras, como 612 345 678.";
   if (id === "mensaje" && valor.length < 10) return "Escribe un mensaje de al menos 10 caracteres.";
   if (id === "privacidad" && !campo.checked) return "Marca la casilla para continuar.";
   return "";
 }
 
-const campos = ["nombre", "correo", "motivo", "mensaje", "privacidad"];
+const campos = ["nombre", "correo", "telefono", "motivo", "mensaje", "privacidad"];
 
 formulario.addEventListener("submit", function (evento) {
   evento.preventDefault();  // evita que la página se recargue
