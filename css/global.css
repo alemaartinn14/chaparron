@@ -70,8 +70,10 @@ img { max-width: 100%; height: auto; }
 .ventajas div, .casos div { display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 2rem; padding: 1.25rem 0; border-top: 1px solid var(--azul); }
 dt { font-size: 1.3rem; }
 dd { margin: 0; max-width: 60ch; }
-.publico { list-style: none; padding: 0; font-size: 1.3rem; }
-.publico li { margin-bottom: .6rem; }
+.publico { list-style: none; padding: 0; margin: 2rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.publico li { background: var(--cielo); border-top: 6px solid var(--amarillo); padding: 1.5rem; transition: transform .2s; }
+.publico li:hover { transform: translateY(-6px); }
+.publico p { margin: 0; }
 .tabla { overflow-x: auto; margin-bottom: 1.5rem; }
 table { border-collapse: collapse; min-width: 620px; width: 100%; max-width: 1000px; }
 th, td { text-align: left; vertical-align: top; padding: .9rem 1rem .9rem 0; border-bottom: 1px solid var(--azul); }
