@@ -41,10 +41,10 @@ El 25 % cubre los gastos y el beneficio. Hay un precio mínimo de 20 €.
 
 | Rol | Persona | Habilidades e intereses que lo justifican | Responsabilidades |
 |---|---|---|---|
-| CEO y COO | `[RELLENAR]` | `[RELLENAR]` | Mapa web, empresa, equipo y entrega |
-| CTO | `[RELLENAR]` | `[RELLENAR]` | Repositorio, contacto, página de blockchain y publicación |
-| CPO y CFO | `[RELLENAR]` | `[RELLENAR]` | Producto, blog, preguntas frecuentes e información legal |
-| CMO y UX/UI Lead | `[RELLENAR]` | `[RELLENAR]` | Portada, plantilla, estilos y socios |
+| CEO y COO | Adrián Alonso | Liderazgo, organización y visión global del proyecto. Interés por la gestión de equipos y la planificación operativa. | Mapa web, empresa, equipo y entrega |
+| CTO | Alejandro Martín | Conocimientos técnicos de desarrollo web, Git/GitHub y despliegue en GitHub Pages. Interés por la arquitectura del código y el control de versiones. | Repositorio, contacto, página de blockchain y publicación |
+| CPO y CFO | Eduardo Andrés Torres Santiso | Interés por la tecnología blockchain y su aplicación a la industria. Curiosidad por el diseño de productos digitales y la planificación financiera. Persona abierta y con ganas de aprender. | Producto, blog, preguntas frecuentes e información legal |
+| CMO y UX/UI Lead | Iker Corral | Creatividad, interés por el diseño visual, la experiencia de usuario y la comunicación de marca. | Portada, plantilla, estilos y socios |
 
 ## 3. Tecnologías utilizadas
 
