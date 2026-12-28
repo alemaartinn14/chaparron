@@ -75,6 +75,7 @@ El 25 % cubre los gastos y el beneficio. Hay un precio mínimo de 20 €.
 | [Descartes Underwriting](https://www.descartesunderwriting.com/) | Seguros paramétricos para empresas | Experiencia en diseñar coberturas |
 | [meteoblue](https://www.meteoblue.com/) | Datos meteorológicos | Históricos y mediciones |
 | [Swiss Re](https://www.swissre.com/) | Reaseguro | Respaldo si llueve en muchos eventos a la vez |
+| [Agroseguro](https://agroseguro.es/) | Gestión de seguros agrarios en España | Experiencia en asegurar daños causados por el tiempo |
 
 Son empresas reales sin relación con este proyecto.
 
