@@ -2,7 +2,8 @@
 const DATOS = [
   "Póliza: 2.000 € si llueve más de 5 mm",
   "Oráculo: han caído 12 mm",
-  "Contrato: 12 es mayor que 5, pagar 2.000 €"
+  "Contrato: 12 es mayor que 5, pagar 2.000 €",
+  "Cliente: ha recibido 2.000 €"
 ];
 
 const contenedor = document.querySelector("#cadena");

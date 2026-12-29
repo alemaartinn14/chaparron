@@ -135,8 +135,7 @@ input[type="text"], input[type="email"], input[type="number"], select, textarea 
 .cadena-simple strong { display: block; color: var(--amarillo); }
 .cadena-simple li + li::before { content: ""; position: absolute; right: 100%; top: 50%; width: 2.6rem; border-top: 4px dotted var(--amarillo); }
 .estado { font-size: 1.3rem; font-weight: 700; min-height: 1.5em; }
-.cadena { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 1.5rem; }
-.eslabon { border: 3px solid var(--azul); padding: 1.25rem; min-width: 0; }
+.cadena { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 1.5rem; }.eslabon { border: 3px solid var(--azul); padding: 1.25rem; min-width: 0; }
 .eslabon.roto { border: 3px dashed var(--rojo); }
 .eslabon label { display: block; font-weight: 700; margin-bottom: .3rem; }
 .eslabon dl { margin: 1rem 0 0; }
