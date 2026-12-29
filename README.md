@@ -2,8 +2,8 @@
 
 Web corporativa de una startup ficticia que usa blockchain para ofrecer un seguro de lluvia a eventos al aire libre. Práctica 2 de Fundamentos, Universidad Francisco de Vitoria.
 
-- **Web:** `[RELLENAR: https://usuario.github.io/nombre-repositorio/]`
-- **Repositorio:** `[RELLENAR]`
+- **Web:** https://alemaartinn14.github.io/chaparron/
+- **Repositorio:** https://github.com/alemaartinn14/chaparron
 
 ## Descripción de la startup
 
@@ -27,7 +27,7 @@ El menú y el pie son iguales en todas las páginas. Los perfiles se abren desde
 
 **Por qué blockchain.** El cliente y la aseguradora tienen intereses opuestos. Un contrato inteligente permite que ambos comprueben las reglas y que ninguno las cambie por su cuenta.
 
-**Cómo se demuestra en la web.** La página Blockchain contiene una cadena de tres bloques con hashes SHA-256 reales: la póliza, el dato del oráculo y la orden de pago. Al cambiar un texto, su hash deja de coincidir y fallan ese bloque y los siguientes.
+**Cómo se demuestra en la web.** La página Blockchain contiene una cadena de cuatro bloques con hashes SHA-256 reales: la póliza, el dato del oráculo, la orden de pago y el cobro del cliente. Al cambiar un texto, su hash deja de coincidir y fallan ese bloque y los siguientes.
 
 **Limitaciones.** Puede llover en el evento y no en la estación (riesgo de base), el resultado depende de que el oráculo dé un dato correcto y un seguro real exigiría una entidad autorizada.
 
@@ -51,12 +51,17 @@ El 25 % cubre los gastos y el beneficio. Hay un precio mínimo de 20 €.
 - **HTML:** contenido y estructura de cada página, con etiquetas como `header`, `nav`, `main` y `footer`.
 - **CSS:** una hoja global, `css/global.css`. Usa variables para los colores, `grid` y `flex` para colocar los elementos y una regla `@media` para el móvil.
 - **JavaScript:** menú móvil, pluviómetro, calculadora, cadena de bloques y validación del formulario. Todo se ejecuta en el navegador.
-- **Git y GitHub:** control de versiones y trabajo en equipo.
+- **Git y GitHub:** control de versiones y trabajo en equipo, desde la web de GitHub y con GitHub Desktop.
 - **GitHub Pages:** publicación de la web.
 - **Fuentes:** Gabarito y Atkinson Hyperlegible, guardadas en el repositorio.
-- **Inteligencia artificial:** se ha usado Claude para generar la base del código y de los textos. `[RELLENAR: qué habéis cambiado, comprobado o hecho vosotros]`
+- **Inteligencia artificial:** hemos usado Claude para generar la base del código y de los textos. También nos ha ayudado a resolver dudas, a preparar algunos cambios, como el teléfono del formulario y el cuarto bloque de la cadena, y a revisar los archivos. Después, cada integrante ha adaptado sus páginas; por ejemplo, la portada tiene ahora tarjetas y hay un socio más.
 
-**Principales aprendizajes:** `[RELLENAR: qué ha aprendido cada uno]`
+**Principales aprendizajes:**
+
+- **Alejandro Martín:** he aprendido cómo se cambia una página web de principio a fin: editar el código, comprobarlo en el navegador, guardarlo con un commit y subirlo para que se publique. Lo que más me ha costado ha sido manejar los menús de GitHub Desktop, que me han parecido complejos.
+- **Adrián Alonso:** `[RELLENAR]`
+- **Eduardo Andrés Torres Santiso:** `[RELLENAR]`
+- **Iker Corral:** `[RELLENAR]`
 
 ### Decisiones técnicas
 
@@ -97,11 +102,13 @@ Son empresas reales sin relación con este proyecto.
 
 ## 6. Problemas encontrados durante el desarrollo
 
-`[RELLENAR con problemas reales: técnicos, de organización o de publicación]`
-
 | Problema | Solución |
 |---|---|
-| `[RELLENAR]` | `[RELLENAR]` |
+| La foto de un perfil estaba en PDF, un formato que no sirve para mostrarla como imagen en la web. | La convertimos a JPG y la recortamos. |
+| Un commit borró la foto en lugar de sustituirla. | Lo vimos al revisar el historial en GitHub, volvimos a añadirla y comprobamos que se había subido. |
+| Al pegar el código del teléfono en el formulario quedaron etiquetas mal cerradas. | Lo detectamos al revisar el archivo y lo corregimos antes de subirlo. |
+| El repositorio estaba en una carpeta de iCloud, que puede dar problemas con Git. Al clonarlo en otra, falló la primera vez. | Repetimos la clonación en una carpeta local. |
+| GitHub Desktop no podía conectar con GitHub y faltaban 15 commits del equipo. | Recuperamos la conexión e hicimos pull antes de seguir editando. |
 
 ## 7. Conclusiones
 
