@@ -77,7 +77,7 @@ Cada integrante dispone de una página personal donde se presentan sus estudios,
 
 - **Eduardo Andrés Torres Santiso:** `[RELLENAR]`
 
-- **Iker Corral:** `[RELLENAR]`
+- **Iker Corral:** al principio de esta práctica ya tenía una base de programación y desarrollo web por mis estudios de DAM y DAW, sobre todo en Java. Al hacer el proyecto he mejorado mi manejo de HTML y CSS, modificando la portada para mostrar los tipos de cliente en tarjetas que se adaptan al ordenador y al móvil. También he reforzado el uso de GitHub, editando los archivos desde la web, subiendo imágenes y registrando cada cambio con un commit.
 
 ### Decisiones técnicas
 
