@@ -32,7 +32,7 @@ El menú y el pie son iguales en todas las páginas. Los perfiles se abren desde
 
 **Limitaciones.** Puede llover en el evento y no en la estación (riesgo de base), el resultado depende de que el oráculo dé un dato correcto y un seguro real exigiría una entidad autorizada.
 
-**Modelo de negocio.** Pago por evento o cuota de temporada. Precio de la demostración:
+**Modelo de negocio.** Pago por evento o cuota mensual. Precio de la demostración:
 
 `precio = dinero asegurado × probabilidad de superar el límite × 1,25`
 
