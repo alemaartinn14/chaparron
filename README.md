@@ -75,7 +75,7 @@ Cada integrante dispone de una página personal donde se presentan sus estudios,
 
 - **Adrián Alonso:** antes de comenzar esta práctica tenía conocimientos básicos de programación en C, pero poca experiencia en desarrollo web. Durante el proyecto he aprendido a utilizar Visual Studio Code, modificar archivos HTML, incorporar imágenes y comprender cómo se relacionan las diferentes páginas de una web. También he aprendido a clonar un repositorio, actualizarlo mediante fetch y pull, realizar commits y subir los cambios con push. Lo que más me ha costado ha sido entender cómo funciona GitHub cuando varias personas modifican el mismo proyecto. Esta práctica me ha permitido mejorar mis conocimientos técnicos y comprender la importancia de la organización y la coordinación en un trabajo en equipo.
 
-- **Eduardo Andrés Torres Santiso:** `[RELLENAR]`
+- **Eduardo Andrés Torres Santiso:** He aprendido a trasladar una idea de negocio a una página web funcional, definiendo planes de precios y un modelo financiero coherente.También he entendido cómo la tecnología blockchain y los contratos inteligentes permiten automatizar acuerdos sin intermediarios.
 
 - **Iker Corral:** al principio de esta práctica ya tenía una base de programación y desarrollo web por mis estudios de DAM y DAW, sobre todo en Java. Al hacer el proyecto he mejorado mi manejo de HTML y CSS, modificando la portada para mostrar los tipos de cliente en tarjetas que se adaptan al ordenador y al móvil. También he reforzado el uso de GitHub, editando los archivos desde la web, subiendo imágenes y registrando cada cambio con un commit.
 
